@@ -63,3 +63,7 @@ thank you!
 
 ## What is Enlight and why should I use it?
 Enlight is a collection of articles and tutorials to enhance the process of learning to code. With topics spanning over many languages and technologies, Enlight is the home for everything development related. A couple years ago, I started to learn web development. At first, I ended up taking many courses and reading books learning. However, I learned so many terms, objects, statements, etc. that I couldn’t really implement them. Then, I started to make mini-projects by following tutorials online and scraping through code on GitHub. I believe that the best way to learn is to create. Make something cool. Then, with your newfound knowledge, make it even better. Trust me, you’ll amaze yourself.
+
+## code review demo
+
+This line was added by an automated smoke test of the Claude Code code-review plugin.
